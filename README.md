@@ -1,3 +1,9 @@
+> **Proyecto de aprendizaje · Historical coursework**
+>
+> Calculadora web básica creada durante mi formación para practicar HTML, CSS y JavaScript. Conservada como evidencia de aprendizaje, no como aplicación de producción. La implementación original documenta el uso de `eval()`, una práctica que debe sustituirse por un evaluador de operaciones restringido antes de reutilizar el código. No se ha verificado la ejecución actual.
+>
+> [Portfolio profesional / Professional portfolio](https://david-sanara.web.app/)
+
 ## Índice 
 
 - [Mini Calculadora con JavaScript](#mini-calculadora-con-javascript)
